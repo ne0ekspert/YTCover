@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YTCover</title>
+    <link rel="stylesheet" href="popup.css">
+    <script src="settings.js" defer></script>
+    <script src="popup.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>YTCover</h1>
+      <label class="master-switch">
+        <span>Enable covering</span>
+        <input type="checkbox" role="switch" name="coverEnabled" disabled>
+      </label>
+      <label>
+        <span>Cover video titles</span>
+        <input type="checkbox" role="switch" name="coverTitles" disabled>
+      </label>
+      <label>
+        <span>Title style</span>
+        <select name="titleStyle" disabled></select>
+      </label>
+      <label>
+        <span>Cover uploader names</span>
+        <input type="checkbox" role="switch" name="coverUploaders" disabled>
+      </label>
+      <label>
+        <span>Uploader style</span>
+        <select name="uploaderStyle" disabled></select>
+      </label>
+      <label>
+        <span>Cover thumbnails</span>
+        <input type="checkbox" role="switch" name="coverThumbnails" disabled>
+      </label>
+      <p id="status" role="status"></p>
+    </main>
+  </body>
+</html>

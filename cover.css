@@ -1,0 +1,62 @@
+[data-ytcover-text] {
+  display: contents;
+}
+
+.ytcover-source {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.ytcover-block {
+  display: inline-block;
+  box-sizing: border-box;
+  inline-size: 0.5em;
+  block-size: 0.72em;
+  padding-inline-end: 0.06em;
+  overflow: hidden;
+  direction: ltr;
+  text-align: start;
+  text-indent: 200%;
+  white-space: nowrap;
+  background-color: currentColor;
+  background-clip: content-box;
+}
+
+.ytcover-block-wide {
+  inline-size: 1em;
+}
+
+[data-ytcover-thumbnail] {
+  position: relative;
+  isolation: isolate;
+  background: transparent !important;
+}
+
+[data-ytcover-thumbnail] > * {
+  opacity: 0 !important;
+}
+
+[data-ytcover-thumbnail]:has(:focus-visible) {
+  outline: auto;
+}
+
+[data-ytcover-thumbnail]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  border-radius: inherit;
+  color: #555;
+  background:
+    linear-gradient(to bottom right, transparent calc(50% - 0.5px), currentColor 0, currentColor calc(50% + 0.5px), transparent 0),
+    linear-gradient(to bottom left, transparent calc(50% - 0.5px), currentColor 0, currentColor calc(50% + 0.5px), transparent 0);
+  pointer-events: none;
+}
+
+html[dark] [data-ytcover-thumbnail]::after {
+  color: #bbb;
+}

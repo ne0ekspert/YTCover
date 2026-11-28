@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YTCover",
+  "version": "0.1.0",
+  "description": "Cover suggested video titles, uploaders, and thumbnails on YouTube.",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "YTCover",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["cover.css"],
+      "js": ["settings.js", "cover.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
