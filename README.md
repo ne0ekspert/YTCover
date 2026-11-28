@@ -19,3 +19,7 @@ Click **YTCover** in the Chrome toolbar or in Chrome’s Extensions menu to open
 The master switch and all three covers are on by default. If you used the original single switch, its setting is used until you change each individual switch. Changes apply to open YouTube tabs and are saved in the current Chrome profile.
 
 **Title style** and **Uploader style** can each use **Blocks** or an encoding that reads the selected letters' UTF-8 bytes as garbled text. Your previous text style applies to both until you change them individually. **UTF-16LE** also garbles basic Latin letters. The legacy encodings leave plain ASCII letters intact.
+
+## License
+
+YTCover is licensed under the GNU General Public License, version 3 only (`GPL-3.0-only`). See [LICENSE](LICENSE) for the full text.
