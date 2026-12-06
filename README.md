@@ -6,6 +6,10 @@ YTCover covers suggested video cards on the YouTube Home feed and beside the vid
 - Punctuation, brackets, slashes, digits, spaces, emoji, and letters from other scripts remain visible.
 - Thumbnail images are replaced by two 1 CSS pixel diagonal lines on a transparent background. The cards remain clickable.
 
+## Sample
+
+![YouTube Home with garbled video titles and uploader names, and transparent thumbnails marked with an X](docs/sample.png)
+
 ## Install in Chrome
 
 1. Open `chrome://extensions` and enable **Developer mode**.
